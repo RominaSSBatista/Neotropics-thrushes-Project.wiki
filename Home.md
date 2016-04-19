@@ -11,4 +11,4 @@ There are a list of Repositories on GitHub which share codes and pipelines to he
 + 5. [Mats Töpel](https://github.com/mtop)
 + 6. [The Bioinformatics Group](https://github.com/The-Bioinformatics-Group/albiorix/wiki/Tutorials)
 
-**WARNING MESSAGE:** Be sure you are going to cite the right manuscript for each code you used in your work. 
+**WARNING MESSAGE:** Be sure you are going to cite the right manuscript and/or repository for each code you used in your work. 
